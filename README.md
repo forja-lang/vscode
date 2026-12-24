@@ -1,6 +1,6 @@
 # 🔥 Forja para Visual Studio Code
 
-[![Version](https://img.shields.io/badge/version-0.9.7-007ACC?logo=visualstudiocode)](https://github.com/forja-lang/forja)
+[![Version](https://img.shields.io/badge/version-0.14.0-007ACC?logo=visualstudiocode)](https://github.com/forja-lang/forja)
 [![Marketplace](https://img.shields.io/badge/vscode-marketplace-007ACC?logo=visualstudiocode)](https://github.com/forja-lang/forja)
 [![Licencia](https://img.shields.io/badge/license-MIT-green)](LICENSE.md)
 
@@ -154,7 +154,7 @@ La paleta de colores de esta extensión es idéntica a la usada en el comando CL
 ### Desde terminal
 
 ```bash
-code --install-extension forja-syntax-0.9.7.vsix
+code --install-extension forja-syntax-0.14.0.vsix
 ```
 
 ---
@@ -203,7 +203,7 @@ Para desarrollo:
 
 ## 📝 Notas de versión
 
-**Versión actual: 0.9.7** — Comandos alineados con la CLI 0.9.7: sin flags (`--fast`, `--jit`, `--aot`, `--gui`, `--asm`, `--target`), configuración exclusivamente en `forja.yaml`, y verbos reales (`ejecutar`, `compilar`, `asm`, `medir`, `formatear`, `documentar`, `diagrama`, `transpilar`, `test`, `repl`, `aprender`, `nuevo`).
+**Versión actual: 0.14.0** — Comandos alineados con la CLI 0.14.0: sin flags (`--fast`, `--jit`, `--aot`, `--gui`, `--asm`, `--target`), configuración exclusivamente en `forja.yaml`, y verbos reales (`ejecutar`, `compilar`, `asm`, `medir`, `formatear`, `documentar`, `diagrama`, `transpilar`, `test`, `repl`, `aprender`, `nuevo`).
 
 ---
 
